@@ -1,2 +1,1 @@
-Welcome to the insight-pac-api wiki!
-can you please enable "lastpaidtime" in bitcoind.js ?
+Can you please enable "lastpaidtime" in bitcoind.js ?
